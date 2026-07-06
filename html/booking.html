@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../style/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SX1</title>
+    <link rel="icon" href="img">
+</head>
+<body>
+    <form>
+        <table>
+            <caption>
+                <h2>Create Booking</h2>
+            </caption>
+            <tr>
+                <td><label>Customer Name:</label></td>
+                <td>
+                    <input type="text"
+                    name="txtCusName"
+                    placeholder="type Here.."
+                </td>
+            </tr>
+             <tr>
+                <td><label>Customer Phone</label></td>
+                <td>
+                    <input type="text"
+                    name="txtCusPhone"
+                    placeholder="type Here.."
+                </td>
+            </tr>
+                <tr>
+                <td><label>Customer ID Card</label></td>
+                <td>
+                    <input type="text"
+                    name="txtCusIDCard"
+                    placeholder="type here..">
+                    <input type="file"
+                    name="fileCusIDCard">
+                    
+                </td>
+            </tr>
+             <tr>
+                <td><label>Date CheckIn</label></td>
+                <td>
+                    <input type="date"
+                    name="DateCheckIn">
+                </td>
+            </tr>
+            <tr>
+                <td><label>Room Number</label></td>
+                <td>
+                    <select name="RNum" multiple>
+                        <option>101</option>
+                        <option>102</option>
+                        <option>104</option>
+                        <option>105</option>
+                        <option>106</option>
+                        <option>201</option>
+                        <option>202</option>
+                        <option>203</option>
+                        <option>204</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Date CheckOut</label></td>
+                <td>
+                    <input type="date"
+                    name="DateCheckOut">
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Insert">
+                </td>
+            </tr>
+        </table>
+    </form>
+    
+</body>
+</html>
